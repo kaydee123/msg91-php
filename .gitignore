@@ -1,0 +1,29 @@
+# Composer
+/vendor/
+composer.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# PHP
+*.log
+*.cache
+
+# Testing
+.phpunit.result.cache
+.phpunit.cache
+/phpunit.xml
+
+# Build
+/build/
+/dist/
+
+# Manual API Testing Files
+test-api.php
+test-web.php
+TESTING.md

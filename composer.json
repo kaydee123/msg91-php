@@ -1,0 +1,45 @@
+{
+    "name": "kaydee123/msg91-php",
+    "description": "A PHP client library for MSG91 SMS and OTP services. Compatible with PHP 8.0 through 8.5.",
+    "type": "library",
+    "keywords": [
+        "msg91",
+        "sms",
+        "otp",
+        "messaging",
+        "api"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "kaydee123",
+            "homepage": "https://github.com/kaydee123"
+        }
+    ],
+    "require": {
+        "php": ">=8.0,<8.6",
+        "guzzlehttp/guzzle": "^6.5|^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0|^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Kaydee123\\Msg91\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Kaydee123\\Msg91\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "platform": {
+            "php": "8.0"
+        },
+        "sort-packages": true
+    }
+}
+
